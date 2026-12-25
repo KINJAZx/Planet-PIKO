@@ -1,0 +1,15 @@
+{
+  "driver": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+  "viewport": [
+    390,
+    844
+  ],
+  "sampleFrames": 257,
+  "p50": 16.7,
+  "p95": 33.4,
+  "calls": 128,
+  "triangles": 667329,
+  "geometries": 113,
+  "textures": 42,
+  "loadedBytes": 2334953
+}

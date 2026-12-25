@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+content/private.json
+*.blend1
+*.tsbuildinfo
+test-results/
+__pycache__/
+*.zip
+.DS_Store
+.vercel

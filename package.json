@@ -1,0 +1,45 @@
+{
+  "name": "planet-piko",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app game components lib",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "online": "node --env-file=.env.online scripts/owner.mjs",
+    "db:migrate": "node --env-file-if-exists=.env.local scripts/owner.mjs migrate",
+    "invite:create": "node --env-file-if-exists=.env.local scripts/owner.mjs create",
+    "reply:read": "node --env-file-if-exists=.env.local scripts/owner.mjs read",
+    "invite:revoke": "node --env-file-if-exists=.env.local scripts/owner.mjs revoke",
+    "invite:delete": "node --env-file-if-exists=.env.local scripts/owner.mjs delete"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "playwright": "^1.66.1",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
