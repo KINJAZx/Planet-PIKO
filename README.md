@@ -79,13 +79,10 @@ Mobil tidak pernah berbelok sendiri. Kalau tersesat, ikuti panah kuning. Menu ju
 
 ## Cara dunianya dibuat
 
-```mermaid
-flowchart LR
-  A["Python<br>art/*.py"] --> B["Blender<br>model dan bayangan halus"]
-  B --> C["GLB dan tekstur<br>art/renders"]
-  C --> D["Kompres meshopt dan WebP<br>public/"]
-  D --> E["Three.js dan shader<br>di GPU pemain"]
-```
+1. Kode Python di [`art`](art) membentuk model, tanaman, dan awan.
+2. Blender menghitung bayangan halus dan merender tekstur. Hasil aslinya ada di [`art/renders`](art/renders).
+3. Skrip di [`scripts`](scripts) mengompres model (meshopt) dan tekstur (WebP) ke [`public`](public).
+4. Three.js dan shader di [`game`](game) menggambar dunianya di GPU pemain.
 
 - **Model:** semua bangunan, mobil, dan Piko dibentuk lewat kode Python di Blender, jadi bisa dibuat ulang kapan saja.
 - **Planet:** jari-jarinya 32 m. Rumput per helai, angin, riak air, kaustik, dan bulu Piko dihitung oleh shader.
