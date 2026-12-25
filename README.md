@@ -41,7 +41,7 @@ Klik gambar mana pun untuk membuka modelnya di GitHub, lalu geser untuk memutarn
 </tr>
 </table>
 
-Berkas STL di `docs/3d` hanya untuk dilihat: bentuknya disederhanakan dan tanpa warna. Versi aslinya ada di [`public/models`](public/models) (GLB untuk game) dan [`art/renders`](art/renders) (GLB penuh dan proyek Blender).
+Berkas STL di `docs/3d` hanya untuk dilihat, tanpa warna dan tekstur. Versi aslinya ada di [`public/models`](public/models) (GLB untuk game) dan [`art/renders`](art/renders) (GLB penuh dan proyek Blender).
 
 ## Perjalanannya
 
@@ -66,14 +66,14 @@ Berkas STL di `docs/3d` hanya untuk dilihat: bentuknya disederhanakan dan tanpa 
 
 ## Cara main
 
-| Aksi              | Komputer                             | HP                    |
-| ----------------- | ------------------------------------ | --------------------- |
-| Maju, rem, mundur | <kbd>W</kbd> <kbd>S</kbd> atau panah | Tombol panah          |
-| Belok             | <kbd>A</kbd> <kbd>D</kbd> atau panah | Geser setir           |
-| Lebih cepat       | <kbd>Shift</kbd>                     |                       |
-| Klakson           | <kbd>H</kbd>                         | Tombol toa |
-| Masuk ke lokasi   | <kbd>E</kbd>                         | Tombol merah          |
-| Kembali ke jalan  | <kbd>R</kbd>                         | Lewat menu            |
+| Aksi              | Komputer                             | HP           |
+| ----------------- | ------------------------------------ | ------------ |
+| Maju, rem, mundur | <kbd>W</kbd> <kbd>S</kbd> atau panah | Tombol panah |
+| Belok             | <kbd>A</kbd> <kbd>D</kbd> atau panah | Geser setir  |
+| Lebih cepat       | <kbd>Shift</kbd>                     |              |
+| Klakson           | <kbd>H</kbd>                         | Tombol toa   |
+| Masuk ke lokasi   | <kbd>E</kbd>                         | Tombol merah |
+| Kembali ke jalan  | <kbd>R</kbd>                         | Lewat menu   |
 
 Mobil tidak pernah berbelok sendiri. Kalau tersesat, ikuti panah kuning. Menu juga punya gas otomatis, antar ke lokasi, mode ringan, dan pengurangan gerak.
 
